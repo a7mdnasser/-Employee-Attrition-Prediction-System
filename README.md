@@ -78,7 +78,7 @@ Users can:
 ### 1. Clone the Repository
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/a7mdnasser/-Employee-Attrition-Prediction-System.git Employee-Attrition-Prediction
 cd Employee-Attrition-Prediction
 ```
 
@@ -109,3 +109,19 @@ python -m streamlit run app.py
 ```
 
 The application will open in your browser.
+
+## Run with Docker
+
+You can run the application using Docker without manually installing Python or the required dependencies.
+
+### 1. Pull the Docker Image
+
+```bash
+docker pull ahmdnasser/employee-attrition-app:latest
+```
+
+### 2. Run the Container
+
+```bash
+docker run -d -p 8501:8501 --name employee-attrition-container ahmdnasser/employee-attrition-app:latest
+```
